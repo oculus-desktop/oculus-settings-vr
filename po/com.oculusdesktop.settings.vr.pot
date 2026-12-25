@@ -1,0 +1,175 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the com.oculusdesktop.settings.vr package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: com.oculusdesktop.settings.vr\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 18:52+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: src/Page.vala:35 src/Plug.vala:19
+msgid "VR Headset"
+msgstr ""
+
+#: src/Page.vala:39
+msgid ""
+"Play PC VR games on a Meta Quest or other standalone headset, over Wi-Fi or "
+"a USB cable."
+msgstr ""
+
+#: src/Page.vala:53
+msgid "WiVRn"
+msgstr ""
+
+#: src/Page.vala:53
+msgid "Streams games from this computer to the headset"
+msgstr ""
+
+#: src/Page.vala:55
+msgid "Steam"
+msgstr ""
+
+#: src/Page.vala:55
+msgid "Where most VR games come from"
+msgstr ""
+
+#: src/Page.vala:65
+msgid "Disconnect"
+msgstr ""
+
+#: src/Page.vala:72 src/Page.vala:255
+msgid "Headset"
+msgstr ""
+
+#: src/Page.vala:75
+msgid "No headsets are paired yet"
+msgstr ""
+
+#: src/Page.vala:83
+msgid ""
+"On the headset, install WiVRn from the Meta Store, open it and choose this "
+"computer. The headset app and this computer must be the same version: update "
+"both if the headset says they differ."
+msgstr ""
+
+#: src/Page.vala:87
+msgid "Pair a Headset"
+msgstr ""
+
+#: src/Page.vala:92
+msgid "Stop Pairing"
+msgstr ""
+
+#: src/Page.vala:98
+msgid "Paired Headsets"
+msgstr ""
+
+#: src/Page.vala:105
+msgid "Set Up"
+msgstr ""
+
+#: src/Page.vala:163
+msgid "Install…"
+msgstr ""
+
+#: src/Page.vala:199
+msgid "Couldn’t change VR streaming. Try again."
+msgstr ""
+
+#: src/Page.vala:220
+msgid "Not installed"
+msgstr ""
+
+#: src/Page.vala:222
+msgid "Off"
+msgstr ""
+
+#: src/Page.vala:224 src/Page.vala:244
+msgid "Starting…"
+msgstr ""
+
+#: src/Page.vala:226
+msgid "Connected"
+msgstr ""
+
+#: src/Page.vala:228
+msgid "Waiting for a headset"
+msgstr ""
+
+#: src/Page.vala:245
+msgid "If this doesn’t finish, turn VR streaming off and on again."
+msgstr ""
+
+#: src/Page.vala:249
+msgid "No headset connected"
+msgstr ""
+
+#: src/Page.vala:250
+msgid ""
+"Open WiVRn on the headset, on the same network as this computer or connected "
+"by USB."
+msgstr ""
+
+#: src/Page.vala:262
+#, c-format
+msgid "Battery %d%%, charging"
+msgstr ""
+
+#: src/Page.vala:263
+#, c-format
+msgid "Battery %d%%"
+msgstr ""
+
+#: src/Page.vala:267
+#, c-format
+msgid "%.0f Hz"
+msgstr ""
+
+#: src/Page.vala:271
+#, c-format
+msgid "%.0f Mbit/s"
+msgstr ""
+
+#: src/Page.vala:279
+#, c-format
+msgid "PIN: %s"
+msgstr ""
+
+#: src/Page.vala:309
+#, c-format
+msgid "Last connected %s"
+msgstr ""
+
+#: src/Page.vala:310
+msgid "Never connected"
+msgstr ""
+
+#: src/Page.vala:322
+msgid "Rename"
+msgstr ""
+
+#: src/Page.vala:334
+msgid "Forget"
+msgstr ""
+
+#: src/Plug.vala:20
+msgid "Play PC VR games on a headset"
+msgstr ""
+
+#: src/Plug.vala:48
+msgid "Pair a headset"
+msgstr ""
+
+#: src/Plug.vala:49
+msgid "Meta Quest"
+msgstr ""

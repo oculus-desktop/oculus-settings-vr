@@ -1,0 +1,39 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the extra package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: extra\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 18:52+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=CHARSET\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: data/vr.metainfo.xml.in:10
+msgid "VR Headset Settings"
+msgstr ""
+
+#: data/vr.metainfo.xml.in:11
+msgid "Play PC VR games on a headset"
+msgstr ""
+
+#: data/vr.metainfo.xml.in:13
+msgid ""
+"Sets up streaming PC VR games to a Meta Quest or other standalone headset."
+msgstr ""
+
+#: data/vr.metainfo.xml.in:23
+msgid "Oculus Desktop Project"
+msgstr ""
+
+#: data/vr.metainfo.xml.in:30
+msgid "Initial release."
+msgstr ""

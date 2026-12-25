@@ -1,0 +1,21 @@
+#!/bin/sh
+# Runs the VR streaming server (WiVRn) on the discrete GPU where there is one, the GPU games render on. The server
+# encodes the frames games draw, so it has to see the same one.
+# What is plugged in as it starts, for oculus-vr-device-added to compare with
+"$(dirname "$0")/oculus-vr-devices" > "${XDG_RUNTIME_DIR:?}/oculus-vr-server.devices"
+# SteamVR's lighthouse driver (for its controllers and trackers) looks for Steam at ~/.steam/root, which in the server's
+# sandbox is the server's own copy of ~/.steam: point it at Flatpak Steam's folder
+steam="$HOME/.var/app/com.valvesoftware.Steam/.local/share/Steam"
+steamvr=
+if [ -d "$steam/steamapps/common/SteamVR" ]; then
+    mkdir -p "$HOME/.var/app/io.github.wivrn.wivrn/.steam"
+    ln -sfn "$steam" "$HOME/.var/app/io.github.wivrn.wivrn/.steam/root"
+    steamvr="--env=STEAMVR_PATH=$steam/steamapps/common/SteamVR"
+fi
+server="/usr/bin/flatpak run --die-with-parent $steamvr --command=wivrn-server io.github.wivrn.wivrn"
+# Not `switcherooctl launch` alone: that picks a GPU that isn't the default, which can be the slower one
+gpu=$(switcherooctl list 2>/dev/null | awk '/^Device:/ { device = $2 } /Discrete: *yes/ { print device; exit }')
+if [ -n "$gpu" ]; then
+    exec switcherooctl launch -g "$gpu" $server
+fi
+exec $server
